@@ -1,5 +1,4 @@
-code
-Markdown
+
 # PicLumen Batch Generator - Extensão para Chrome/Edge
 
 [![Versão](https://img.shields.io/badge/Vers%C3%A3o-V2.4-blue)](https://github.com/leandrofussiger/PiclumenBatchGenerator)
