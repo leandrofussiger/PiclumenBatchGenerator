@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ajuda - PicLumen Batch Generator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 400px;
+      padding: 20px;
+      background-color: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+    h1 {
+      color: #5e17eb;
+      font-size: 24px;
+      border-bottom: 2px solid #5e17eb;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      color: #444;
+      font-size: 18px;
+      margin-top: 25px;
+      margin-bottom: 10px;
+    }
+    p, ul {
+      margin-bottom: 15px;
+    }
+    ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+    li {
+      margin-bottom: 5px;
+    }
+    strong {
+      color: #333;
+    }
+    .note {
+      background-color: #fff3cd;
+      border-left: 5px solid #ffc107;
+      padding: 10px 15px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      color: #856404;
+    }
+    .footer {
+      margin-top: 30px;
+      border-top: 1px solid #eee;
+      padding-top: 15px;
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+    }
+    .footer a {
+      color: #007bff;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Estilos para Modo Noturno (opcional, se quiser que o help file também mude) */
+    body.dark-mode {
+        background-color: #2c2c2c;
+        color: #f0f0f0;
+    }
+    body.dark-mode h1 {
+        color: #9d6ffc; /* Um tom roxo mais claro para contraste */
+        border-bottom-color: #9d6ffc;
+    }
+    body.dark-mode h2 {
+        color: #bbb;
+    }
+    body.dark-mode strong {
+        color: #f0f0f0;
+    }
+    body.dark-mode .note {
+        background-color: #4a3c00;
+        border-left-color: #ffda6a;
+        color: #ffda6a;
+    }
+    body.dark-mode .footer a {
+        color: #8ab4f8;
+    }
+  </style>
+</head>
+<body>
+  <h1>Ajuda - PicLumen Batch Generator (V.2.4)</h1>
+
+  <p>Bem-vindo à extensão <strong>PicLumen Batch Generator</strong>! Esta ferramenta permite que você automatize a geração de múltiplas imagens no PicLumen, enviando uma lista de prompts em sequência e, opcionalmente, baixando-as automaticamente.</p>
+
+  <h2>Como Usar</h2>
+
+  <h3>Aba "Gerador"</h3>
+  <ul>
+    <li><strong>Área de Texto (Prompts):</strong> Insira seus prompts, um por linha. Cada linha será tratada como um prompt individual para uma nova geração de imagem.</li>
+    <li><strong>Botão "Gerar Imagens":</strong> Inicia o processo de geração. Certifique-se de estar na página de criação do PicLumen (<code>https://www.piclumen.com/app/create*</code>). Se você não estiver, a extensão tentará abrir essa página para você.</li>
+    <li><strong>Botão "Parar Geração":</strong> Interrompe o processo de geração a qualquer momento. As imagens que já foram enviadas para geração continuarão seus processos, mas nenhum novo prompt será enviado.</li>
+    <li><strong>Botão "Limpar Prompts":</strong> Limpa a área de texto dos prompts. Não pode ser usado enquanto uma geração está ativa.</li>
+    <li><strong>Status da Geração:</strong> Um texto abaixo da área de prompts mostrará o progresso (ex: "Gerando imagem 3 de 10...").</li>
+    <li><strong>Mensagem Final:</strong> Ao final da geração ou em caso de parada, uma mensagem aparecerá com o resumo.</li>
+  </ul>
+
+  <h3>Aba "Configurações"</h3>
+  <ul>
+    <li><strong>Tempo de espera entre prompts (segundos):</strong> Define o tempo que a extensão esperará após enviar um prompt e antes de enviar o próximo. Isso dá tempo ao PicLumen para processar a geração anterior.</li>
+    <li><strong>Atraso mínimo para iniciar download (segundos):</strong> Define o tempo mínimo que a extensão esperará após o envio de um prompt antes de tentar baixar as imagens geradas por ele. Isso garante que as imagens tenham tempo de serem renderizadas na página.</li>
+    <li><strong>Download Automático:</strong> Um toggle para ativar ou desativar o download automático das imagens geradas.
+      <ul>
+        <li>Quando <strong>Ativado</strong>: As imagens serão automaticamente baixadas após o atraso configurado.</li>
+        <li>Quando <strong>Desativado</strong>: As imagens serão geradas, mas você precisará baixá-las manualmente.</li>
+      </ul>
+    </li>
+    <li><strong>Modo Noturno:</strong> Um toggle na parte superior direita da janela do popup para alternar entre o tema claro e escuro da extensão.</li>
+  </ul>
+
+  <div class="note">
+    <strong>Atenção:</strong>
+    <ul>
+      <li>A extensão foi projetada para funcionar melhor na página de criação do PicLumen.</li>
+      <li>Se você fechar a aba do PicLumen durante a geração, a extensão tentará parar o processo.</li>
+      <li>Se você mudar para outra aba, a extensão tentará reativar a aba do PicLumen para continuar o processo.</li>
+    </ul>
+  </div>
+
+  <h2>Dicas</h2>
+  <ul>
+    <li>Mantenha a aba do PicLumen aberta e visível para um funcionamento ideal.</li>
+    <li>Ajuste os tempos de espera nas configurações de acordo com a velocidade de geração do PicLumen e sua conexão.</li>
+    <li>Sempre verifique o status na janela da extensão para acompanhar o progresso.</li>
+  </ul>
+
+  <div class="footer">
+    Extensão by <a href="https://github.com/leandrofussiger" target="_blank">@leandrofussiger</a> | V.2.4
+  </div>
+
+  <script>
+    // Este script é apenas para aplicar o modo noturno se o popup principal estiver em modo noturno
+    // e o usuário abrir este help.html em uma janela separada via chrome.tabs.create
+    document.addEventListener('DOMContentLoaded', async () => {
+        try {
+            const data = await chrome.storage.local.get('isDarkMode');
+            if (data.isDarkMode) {
+                document.body.classList.add('dark-mode');
+            }
+        } catch (e) {
+            console.log("Não foi possível carregar o modo noturno para o help file.", e);
+        }
+    });
+  </script>
+</body>
+</html>

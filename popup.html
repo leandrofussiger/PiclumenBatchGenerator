@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>PicLumen Batch Generator</title> <!-- Nome da aplicação corrigido no título -->
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1 id="appName">PicLumen Batch Generator <span id="appVersion">V.2.4</span></h1> <!-- Nome e Versão da aplicação corrigidos -->
+    <label class="switch">
+      <input type="checkbox" id="darkModeToggle">
+      <span class="slider round">
+        <span class="moon-icon">🌙</span>
+        <span class="sun-icon">☀️</span>
+      </span>
+    </label>
+  </div>
+
+  <!-- Contêiner das Abas -->
+  <div class="tabs">
+    <button class="tab-button active" data-tab="generator">Gerador</button>
+    <button class="tab-button" data-tab="settings">Configurações</button>
+  </div>
+
+  <!-- Conteúdo da Aba Gerador -->
+  <div id="generator" class="tab-content active">
+    <textarea id="promptInput" rows="10" placeholder="Um prompt por linha..."></textarea>
+    <div id="statusMessage"></div>
+
+    <div class="controls">
+      <button id="generateBtn">Gerar Imagens</button>
+      <button id="stopBtn">Parar Geração</button>
+      <button id="clearBtn">Limpar Prompts</button>
+    </div>
+  </div>
+
+  <!-- Conteúdo da Aba Configurações -->
+  <div id="settings" class="tab-content">
+    <div class="setting-item vertical-layout"> <!-- Adicionada classe para layout vertical -->
+      <label for="delayInput">Tempo de espera entre prompts (segundos):</label>
+      <input type="number" id="delayInput" min="5" value="15">
+    </div>
+    
+    <div class="setting-item vertical-layout"> <!-- Adicionada classe para layout vertical -->
+      <label for="downloadDelayInput">Atraso mínimo para iniciar download (segundos):</label>
+      <input type="number" id="downloadDelayInput" min="5" value="20"> <!-- Valor padrão ajustado para 20 como na imagem -->
+    </div>
+    
+    <div class="setting-item switch-setting">
+      <label for="autoDownloadToggle">Download Automático:</label>
+      <label class="switch small-switch">
+        <input type="checkbox" id="autoDownloadToggle">
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </div>
+
+  <div id="finalMessage"></div>
+  <div class="signature">
+	Extensão by <a href="https://github.com/leandrofussiger" target="_blank">@leandrofussiger</a> | V.2.4 | <a href="#" id="helpLink">Ajuda</a>
+</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
